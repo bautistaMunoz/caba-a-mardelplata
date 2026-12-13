@@ -2,14 +2,19 @@
 
 import { Expand } from "lucide-react";
 import Image from "next/image";
-import { useCallback, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type { GalleryCategory, Photo } from "@/data/types";
 import { imageMeta } from "@/lib/images";
 import { Lightbox } from "./Lightbox";
+import { PhotoCarousel } from "./PhotoCarousel";
 
 type GalleryPhoto = Photo & { category: Exclude<GalleryCategory, "todas"> };
 
-/** Grilla tipo masonry (columnas CSS) con filtros y lightbox sobre las fotos filtradas. */
+/**
+ * Galería general con filtros y lightbox sobre las fotos filtradas.
+ * - Mobile (< 768 px): carrusel de una foto por vez (PhotoCarousel).
+ * - Desktop (≥ 768 px): grilla tipo masonry (columnas CSS).
+ */
 export function MasonryGallery({
   photos,
   filters,
@@ -25,39 +30,27 @@ export function MasonryGallery({
     () => (filter === "todas" ? photos : photos.filter((p) => p.category === filter)),
     [filter, photos],
   );
+  const activeLabel = filters.find((f) => f.id === filter)?.label ?? "";
 
   return (
     <div>
-      <div role="group" aria-label="Filtrar fotos" className="no-scrollbar -mx-5 flex gap-2 overflow-x-auto px-5 pb-1 sm:mx-0 sm:flex-wrap sm:px-0">
-        {filters.map((f) => {
-          const active = f.id === filter;
-          return (
-            <button
-              key={f.id}
-              type="button"
-              aria-pressed={active}
-              onClick={() => setFilter(f.id)}
-              className={`min-h-11 shrink-0 rounded-full border px-5 text-sm whitespace-nowrap transition-colors duration-300 ${
-                active
-                  ? "border-bosque bg-bosque text-crema"
-                  : "border-bisonte/50 text-tinta hover:border-bosque hover:bg-menta"
-              }`}
-            >
-              {f.label}
-            </button>
-          );
-        })}
-      </div>
+      <FilterChips filters={filters} active={filter} onChange={setFilter} />
 
       <p className="sr-only" aria-live="polite">
         {visible.length} fotos
       </p>
 
-      <ul className="mt-8 columns-2 gap-3 sm:gap-4 lg:columns-3">
+      {/* Mobile: carrusel. La key hace que al cambiar de filtro vuelva a la primera foto. */}
+      <div className="mt-8 md:hidden">
+        <PhotoCarousel key={filter} photos={visible} label={activeLabel} onOpen={setIndex} />
+      </div>
+
+      {/* Desktop: masonry */}
+      <ul className="mt-8 hidden columns-2 gap-4 md:block lg:columns-3">
         {visible.map((p, i) => {
           const meta = imageMeta(p.src);
           return (
-            <li key={p.src} className="mb-3 break-inside-avoid sm:mb-4">
+            <li key={p.src} className="mb-4 break-inside-avoid">
               <button
                 type="button"
                 onClick={() => setIndex(i)}
@@ -87,6 +80,72 @@ export function MasonryGallery({
       </ul>
 
       <Lightbox photos={visible} index={index} onClose={close} onChange={setIndex} />
+    </div>
+  );
+}
+
+/**
+ * Chips de filtro. En mobile van en una sola fila con scroll horizontal y un fade
+ * en el borde derecho (se apaga al llegar al final). Desde 640 px se acomodan en varias filas.
+ */
+function FilterChips({
+  filters,
+  active,
+  onChange,
+}: {
+  filters: readonly { id: GalleryCategory; label: string }[];
+  active: GalleryCategory;
+  onChange: (id: GalleryCategory) => void;
+}) {
+  const row = useRef<HTMLDivElement>(null);
+  const [atEnd, setAtEnd] = useState(false);
+
+  useEffect(() => {
+    const el = row.current;
+    if (!el) return;
+    const check = () => setAtEnd(el.scrollLeft + el.clientWidth >= el.scrollWidth - 4);
+    check();
+    el.addEventListener("scroll", check, { passive: true });
+    window.addEventListener("resize", check);
+    return () => {
+      el.removeEventListener("scroll", check);
+      window.removeEventListener("resize", check);
+    };
+  }, []);
+
+  return (
+    <div className="relative">
+      <div
+        ref={row}
+        role="group"
+        aria-label="Filtrar fotos"
+        className="no-scrollbar -mx-5 flex gap-2 overflow-x-auto px-5 pb-1 sm:mx-0 sm:flex-wrap sm:px-0"
+      >
+        {filters.map((f) => {
+          const isActive = f.id === active;
+          return (
+            <button
+              key={f.id}
+              type="button"
+              aria-pressed={isActive}
+              onClick={() => onChange(f.id)}
+              className={`min-h-11 shrink-0 rounded-full border px-4 text-[0.82rem] whitespace-nowrap transition-colors duration-300 sm:px-5 sm:text-sm ${
+                isActive
+                  ? "border-bosque bg-bosque text-crema"
+                  : "border-bisonte/50 text-tinta hover:border-bosque hover:bg-menta"
+              }`}
+            >
+              {f.label}
+            </button>
+          );
+        })}
+      </div>
+      <div
+        aria-hidden="true"
+        className={`pointer-events-none absolute inset-y-0 -right-5 w-14 bg-gradient-to-l from-crema to-transparent transition-opacity duration-300 sm:hidden ${
+          atEnd ? "opacity-0" : "opacity-100"
+        }`}
+      />
     </div>
   );
 }
