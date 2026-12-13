@@ -1,0 +1,117 @@
+{
+  "/img/cabana-1-dormitorio/01-living-principal": {
+    "width": 1600,
+    "height": 1066,
+    "blurDataURL": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAABwAgCdASoQAAsAA4BaJYwCdAYs320rWC6z0eAAAP6Nqzqz4pcJ+2EzTa1ogFUTaV+MUhZtmq2XEtOjQmSJhe5m/pPlBn1fdIHBprQOThmLu6nx/VJkuxks4DVLQZE6OAAAAA=="
+  },
+  "/img/cabana-1-dormitorio/02-living-sillon": {
+    "width": 1200,
+    "height": 1600,
+    "blurDataURL": "data:image/webp;base64,UklGRrgAAABXRUJQVlA4IKwAAAAQBACdASoQABUAPu1iqU2ppaOiMAgBMB2JZgCdOUAKjrNLlstxq+5nAAD+h3NNabEc24vXDIOOWxPyJXWUP1hiSH6aFHgag67Rxmn2lD7Ljz6CwBIdaMz2kLh7aUOufOKa1lS5HNtj/HPshLRwYSYW7ne1QchkLc/DeuUtMAb7nwBbQ7bTBsGma9Cr3Hxkg5cmNQvo4iOvVPdKf3Tw1HcyoG4m9CgEhOg+4AAA"
+  },
+  "/img/cabana-1-dormitorio/03-cocina-y-escalera": {
+    "width": 1600,
+    "height": 1066,
+    "blurDataURL": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAAAQAgCdASoQAAsAA4BaJZACdAYstLLJnLm0APXFIkvAHu101zz420gGBNr79Y2fx0INRuYTkfX/UbViJj1XTYgJrbk6CP2lfbGZvsrj49XHi7FtjbJ6jLlz278EZZCl5lWDvMzbp7oAAA=="
+  },
+  "/img/cabana-1-dormitorio/04-comedor-y-tv": {
+    "width": 1600,
+    "height": 1200,
+    "blurDataURL": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAAAwAgCdASoQAAwAA4BaJYgCdAYvNKywBPwEAAD+rZCU/QguEdU+HywWLA6IxGDqowQzSA/U9xNXOxg4HStDnWuA/FRpAthczYZM+VzFOmjVVFKkj/cc/lJEe49+9aDnVAAAAA=="
+  },
+  "/img/cabana-1-dormitorio/05-dormitorio-ventanal": {
+    "width": 1600,
+    "height": 1066,
+    "blurDataURL": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAAAwAgCdASoQAAsAA4BaJYgCdAYrx2gpth++iAD78/wfqQ1Hl/FxhA7mMoL+rJ/Kp1ZM8k67dHBUodiRLdDdsR5DJckGCCrhHnATE4xHz88Sg8m6ksmCJKCeyPU3ZNwR3LGCtMRpAkgAAA=="
+  },
+  "/img/cabana-1-dormitorio/06-dormitorio-cama": {
+    "width": 1600,
+    "height": 1066,
+    "blurDataURL": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAABQAgCdASoQAAsAA4BaJZACdAYwTdwsvANnj1AA/uzh62b6c2q6ue1ZUYpPUHBBgCYcyga66HTF8udS58ddfMmQe9Dj/6wXuae0dzHO9GZaftKu7iZ++ZVO13aq5t7Ec31yjkOeIAA="
+  },
+  "/img/cabana-1-dormitorio/07-parrilla": {
+    "width": 1200,
+    "height": 1600,
+    "blurDataURL": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAAAwBACdASoQABUAPu1iqU2ppaOiMAgBMB2JZACdH8AguQ0CKfWGAMgC5wAA/ukH63GA8a5ylCj5nN6Pl7b6iD9dfszcsTsLD9ptRX8jNxiWw6CSK/oIQkM77NJdVA1/h4gzulmyAK7VPO5OsOWDHfzrHtnQkJim7LizAh1zUhYgXIA1772RIGDzJfHzJ0zjuCy29UCENQrr5+/gAAA="
+  },
+  "/img/cabana-2-dormitorios/01-comedor-salida-al-jardin": {
+    "width": 1600,
+    "height": 1200,
+    "blurDataURL": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAADwAQCdASoQAAwAA4BaJbACdAEfjt7W6AAA/MwFnn+K+gGh52N5aoGiIWYGarMK0dP4UqpaCGh+myfhz9ba49B+Z4ieou3M4cS/F77BB/Mg2AcF8dsK8B+cZZ8uK29v3fuwAAAA"
+  },
+  "/img/cabana-2-dormitorios/02-comedor-rincon": {
+    "width": 1200,
+    "height": 1600,
+    "blurDataURL": "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAAAwBACdASoQABUAPu1iqU2ppaOiMAgBMB2JaACdMoADKldANUVysU1lxvAA/trDRTXPNzgKcrAGRkTFkfA7ull+eTep9yGFV73ptAHI1mHYO+GT4MFf3HUCCns4hlXqDhPQi1lBUN/RC9r/ZMxoXZLnSA3EKqVglLDU7ux2Uw9h1vaIMBQtqvwOZ3JC2uAmvT8nNTRCyBMlQF4A"
+  },
+  "/img/cabana-2-dormitorios/03-living-con-escalera": {
+    "width": 1600,
+    "height": 1066,
+    "blurDataURL": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAAAQAgCdASoQAAsAA4BaJZgCdAD8ZH3OaNoAAP3EiBy+cs2PaK1AzaXFY7Dn/q0ozniYBbFfklO0AUs2esNwC/hTQn5Due62Wvngq1zC90R1NCLPEE3HF27ol7aD5N9Qmf/64HQ3hAsAAA=="
+  },
+  "/img/cabana-2-dormitorios/04-living-hacia-comedor": {
+    "width": 1200,
+    "height": 1600,
+    "blurDataURL": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAACwBACdASoQABUAPu1iqU2ppaOiMAgBMB2JbACdMoRwA8AawAzCBiUbWjwByisAAP67ZgqV30Ufr3ndD4AjxIvPh6/fQQjtlUXU3cYu0nvCOaRAKwmSA3aNrTMW/J5JF5JqvVCv0ERo1dzQq4bSogW9RgmQPhpV8dO/GZrX7LebaSUdPIJXT4nZeh+7a1h98TqWf3sBeSTN126RPQnbLtZmWPnp8AAA"
+  },
+  "/img/cabana-2-dormitorios/05-dormitorio-principal": {
+    "width": 1066,
+    "height": 1600,
+    "blurDataURL": "data:image/webp;base64,UklGRrwAAABXRUJQVlA4ILAAAACQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JbACdMoRwHaAEEAGzwssRNy2OuawA/uy1JC8L20SoW07bDb/25tnpXwE/ZNWbufiG9ItH2Doug3OQT8qVvXceDcvqysCzeKOvJHtzPVs99LgSP7UnKnUBb3qKHgmMW41Y+OPs7MqtVz1ZXqVD4O8UXs5551FQZaLSYNiueECdO7aD0aP5ItZR8aQVKKmmQxe2ep52ax4QAA=="
+  },
+  "/img/cabana-2-dormitorios/06-dormitorio-camas-simples": {
+    "width": 1200,
+    "height": 1600,
+    "blurDataURL": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAACQBACdASoQABUAPu1iqU2ppaOiMAgBMB2JZgCdMoR1sCoWj7c6WZsr7n7TFAAA/uwLSXKTxbNSV+Dera3yWv8bJjwD8W/CV+D1+QsyaJvdfUp5zh6D5hkhy5WLn7Jn2zv46v5UH7ZyoyJeFDxUwoP+R/Nt+gzSf7BBP0bbdP/TYIYCQwzpopNacYMoHyTo9ZZu/d3/qiNAAA=="
+  },
+  "/img/cabana-2-dormitorios/07-parrilla": {
+    "width": 1600,
+    "height": 1600,
+    "blurDataURL": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAACwAQCdASoQABAAA4BaJaACdAD5xr9AAP3EhkROm/Qi3br0RBR3bkPRiq/ERqbpVJFaWK9v1XbFrsb9Ns7kRWOR4xNNclfjKrES9qCKPSCOTLtUQaHPiTPA8cDlEi6cwzS0bTUVHtXW/V1AAAA="
+  },
+  "/img/exteriores/01-piscina-deck-reposeras": {
+    "width": 1116,
+    "height": 1600,
+    "blurDataURL": "data:image/webp;base64,UklGRsoAAABXRUJQVlA4IL4AAABQBACdASoQABcAPu1iqU2ppaOiMAgBMB2JbACdMoAluRY6VzlswvG4/u8AAM4pdBuYWE4+HxQKqApLanUPLfFEENklfWq+cHf+MlCPgpzt+qJTBX7+2GbOvOyuQrzybdvV8/CnBArSSxBk/bwg+0sBmKSHOf4peXV59ZyA2Mi91DY+je6QFnryjudQc3ubDwCmOxD88RJtCeTzt8ShzaMznLDPxMs/OiTeh+5z0X7egb2cQlfMWDtHMSl1QAAA"
+  },
+  "/img/exteriores/02-jardin-buda": {
+    "width": 1200,
+    "height": 1600,
+    "blurDataURL": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAACQAwCdASoQABUAPu1iqU2ppaOiMAgBMB2JQAAIz7axT/NE8eagAP7ZTp4vXr4xx0g5yvC4x+4jA9ykb0YNsISMgCYJvbv33t+oZ3HHMeeqA+879B8XKCLuFiqtf4HdoRabgr2gKhKfylRE35bamIqNcEhjYuVZVR97nCOQqQAAAA=="
+  },
+  "/img/exteriores/03-cabana-parrilla-y-jardin": {
+    "width": 1066,
+    "height": 1600,
+    "blurDataURL": "data:image/webp;base64,UklGRrwAAABXRUJQVlA4ILAAAACwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JaACw7YxEtmMZfVupjTejh0uj5KQAAPvsKjj9zsvBwnfD/GeElqcEw4NNt4T9hnEQGUYXuTjuD4hnt716Ogf2pZXt0i87pEOG420AdMzlXWbeiwoiGZzcN9vZUVmX/AOfq2ea2O/2gNKqnZdLjyjFn5lPNi2Zvh+a9Ecr3u17bUKPXBrlBXgIapz+n9BRxLQwmuIHBTgAAA=="
+  },
+  "/img/exteriores/04-frente-cabanas-y-parque": {
+    "width": 1200,
+    "height": 1600,
+    "blurDataURL": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAAAQBACdASoQABUAPu1iqU2ppaOiMAgBMB2JZgCdABl7LLTOGfNMP6DaAAD+tySGKuhkzBlMqCupnWqxJVRxBv2/ofWLDCsvjuuxW7+1LBwVf7IWFWiIlyJJSvCNZpc9WlQXFG3NXJYFA/zpIFrZE7VdQ2hdsWo+VJzArXJe/Hi6azuSAAA="
+  },
+  "/img/videos/cabana-2-dormitorios-recorrido-poster": {
+    "width": 464,
+    "height": 832,
+    "blurDataURL": "data:image/webp;base64,UklGRsIAAABXRUJQVlA4ILYAAADwBACdASoQAB0APu1iqU2ppaOiMAgBMB2JbACdMoC4AA33H2mucEQikAcw1xnFPcAA/ulazzjHjZY2rX7jBwFyAtR83uJgXWy4NKaaJ31IvUoVsvXhlWR5mGKxiaun7nEX7Z5uvVukwZXEfToxJf43pohFU9nmrGo/kMjAekc/CBf6Mw+vEPO6SlJI7QXrTkqOZ621SMgQDmDJto+rPsPbaH/AfV+Z0GDHH+iULvp0wz2WGAAAAA=="
+  },
+  "/img/videos/hero-loop-poster": {
+    "width": 1024,
+    "height": 576,
+    "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAQAgCdASoQAAkAA4BaJQBdgBxMynj/BeYAAP7dkjjHECbmugwUNrBxZfoupzIIksfV9z3/K+Hbq+cfkeT9OM8mUIRsnoKomUIAuNc7pt9lKUKPTcAAAA=="
+  },
+  "/img/videos/reel-bosque-poster": {
+    "width": 464,
+    "height": 832,
+    "blurDataURL": "data:image/webp;base64,UklGRsgAAABXRUJQVlA4ILwAAABQBACdASoQAB0APu1iqU2ppaOiMAgBMB2JbAAD5dHD+coPGdP8gHiCvcCgAP7nQLhrrzpKRC04Yss60F1c0OCbs6AmHXMAzvXK463Dt/oOQ7DpfeB6bmVq12QxbaQl4wijRNFLQu/4RY8Ry6wwjfGu5SeonYTPdLIqn3Kz7ZK0FtMU6bQ1Vt28/lgHLhMMS8XbaQHaJm2eVEE4qu1tMWF4E5UHVPf/c2GvjOEdbragMw0Xgv+DVKzv5AAAAA=="
+  },
+  "/img/videos/reel-vacaciones-mesa-poster": {
+    "width": 576,
+    "height": 1024,
+    "blurDataURL": "data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAABQBACdASoQABwAPu1iqU2ppaOiMAgBMB2JagCsAywYYJn4H7UcQBxjMbaAAP66dvPuRBaBXuUrdNm/kAfuMJvKmJ0PhRA66XQWsVl97/+pvEFfTa7qSvCH6Yxf65o//2VOtAHXmrRxqiSejZmAO7zcrBv/Brj4d2npP4zTeA6lgkxynZvpCVFpVqM6a4ahe2PV7C0J1ytDeHumv9tt4tKcKqAAAA=="
+  },
+  "/img/videos/video-general-poster": {
+    "width": 1024,
+    "height": 576,
+    "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAQAgCdASoQAAkAA4BaJQBdgBxMynj/BeYAAP7dkjjHECbmugwUNrBxZfoupzIIksfV9z3/K+Hbq+cfkeT9OM8mUIRsnoKomUIAuNc7pt9lKUKPTcAAAA=="
+  }
+}

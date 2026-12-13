@@ -1,0 +1,117 @@
+@import "tailwindcss";
+
+/* ------------------------------------------------------------------
+   Paleta Tierrafiel: verdes pastel y gris bisonte
+   ------------------------------------------------------------------ */
+@theme {
+  --color-crema: #f7f5f0;
+  --color-menta: #e3ede0;
+  --color-salvia: #a9c4a4;
+  --color-bosque: #4c6c69;
+  --color-bosque-oscuro: #3d5855;
+  --color-bisonte: #8f867c; /* líneas y detalles (no pasa AA como texto chico) */
+  --color-bisonte-texto: #6b635b; /* bisonte para texto: ~5:1 sobre crema */
+  --color-tinta: #3f3a35; /* bisonte-oscuro: texto principal */
+  --color-verde-logo: #4caf5a; /* solo acentos mínimos */
+  --color-whatsapp: #2f7d53; /* verde WhatsApp apagado, AA con blanco */
+
+  --ease-suave: cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+@theme inline {
+  --font-display: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+}
+
+/* ------------------------------------------------------------------
+   Base
+   ------------------------------------------------------------------ */
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-padding-top: 4.5rem;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+  body {
+    @apply bg-crema font-sans text-tinta antialiased;
+    overflow-x: clip;
+  }
+  ::selection {
+    @apply bg-salvia text-tinta;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-bosque);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+  .on-dark :focus-visible {
+    outline-color: var(--color-crema);
+  }
+}
+
+/* ------------------------------------------------------------------
+   Componentes reutilizables
+   ------------------------------------------------------------------ */
+@utility kicker {
+  @apply font-sans text-xs font-medium tracking-[0.22em] uppercase text-bisonte-texto;
+}
+
+@utility section-title {
+  @apply font-display text-[2.4rem] leading-[1.05] font-medium tracking-tight text-tinta sm:text-5xl lg:text-6xl;
+  text-wrap: balance;
+}
+
+@utility container-site {
+  @apply mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-12;
+}
+
+@utility btn {
+  @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-sm px-6 py-3 text-sm font-medium tracking-wide transition-colors duration-300;
+}
+
+@utility btn-primary {
+  @apply btn bg-bosque text-crema hover:bg-bosque-oscuro;
+}
+
+@utility btn-secondary {
+  @apply btn border border-bisonte text-tinta hover:border-bosque hover:bg-menta;
+}
+
+@utility btn-light {
+  @apply btn bg-crema text-bosque hover:bg-menta;
+}
+
+@utility btn-outline-light {
+  @apply btn border border-crema/70 text-crema hover:bg-crema/10;
+}
+
+/* ------------------------------------------------------------------
+   Fade-up al entrar en pantalla (ver components/Reveal.tsx).
+   Solo se oculta si hay JS (clase .js en <html>) y el usuario no pidió menos movimiento.
+   ------------------------------------------------------------------ */
+@media (prefers-reduced-motion: no-preference) {
+  .js .reveal {
+    opacity: 0;
+    transform: translateY(18px);
+    transition:
+      opacity 0.9s var(--ease-suave),
+      transform 0.9s var(--ease-suave);
+    transition-delay: var(--reveal-delay, 0ms);
+  }
+  .js .reveal.is-visible {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Carrusel mobile sin barra de scroll visible */
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
