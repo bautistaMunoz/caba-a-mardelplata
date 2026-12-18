@@ -116,6 +116,7 @@ export const photos = {
     parrilla: { src: img.c1("07-parrilla"), alt: "Parrilla individual con mesa exterior de la cabaña de 1 dormitorio" },
   },
   c2: {
+    mesaJardin: { src: img.c2("08-comedor-mesa-al-jardin"), alt: "Mesa del comedor junto al ventanal abierto al jardín" },
     comedor: { src: img.c2("01-comedor-salida-al-jardin"), alt: "Comedor de la cabaña de 2 dormitorios con salida al jardín" },
     rincon: { src: img.c2("02-comedor-rincon"), alt: "Rincón del comedor" },
     living: { src: img.c2("03-living-con-escalera"), alt: "Living con escalera a la planta alta" },
@@ -208,7 +209,7 @@ export const presentacion = {
   title: "Tu lugar en el *bosque*",
   paragraphs: [
     "Nuestras cabañas están totalmente equipadas para que tu estadía sea lo más confortable posible.",
-    "Estamos en la Reserva Forestal Bosque Peralta Ramos, entre árboles, pájaros y silencio. Desde 2007 recibimos a cada huésped nosotros mismos, y nos ocupamos de que solo tengas que pensar en descansar.",
+    "Ubicación inmejorable. A solo 2 minutos del Faro y rodeado de las mejores playas de la ciudad. Hacia el sur te espera Chapadmalal, y hacia el norte, los paseos de compras de Puerto, Alem y Güemes.",
   ],
   /** Reel vertical al lado del texto. Si es null, se muestra `photo`. */
   video: videos.reelBosque as Video | null,
@@ -266,7 +267,7 @@ export const cabins: Cabin[] = [
     capacity: "4/5 personas",
     bedrooms: "2 dormitorios",
     thumb: photos.c2.living,
-    cover: photos.c2.comedor,
+    cover: photos.c2.mesaJardin,
     description:
       "Living y comedor en planta baja, con salida directa al jardín. En la planta alta, dos dormitorios: uno con cama sommier y otro con camas simples. Parrilla propia con mesa exterior para las comidas en el parque.",
     highlights: [
@@ -276,6 +277,7 @@ export const cabins: Cabin[] = [
       { icon: "grill", title: "Parrilla propia", text: "Con mesa exterior" },
     ],
     gallery: [
+      photos.c2.mesaJardin,
       photos.c2.comedor,
       photos.c2.living,
       photos.c2.livingComedor,
