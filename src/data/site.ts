@@ -127,6 +127,7 @@ export const photos = {
   },
   ext: {
     piscina: { src: img.ext("01-piscina-deck-reposeras"), alt: "Piscina con deck de madera y reposeras al atardecer, rodeada de árboles", position: "100% 62%", zoom: 1.5 },
+    piscinaBuda: { src: img.ext("05-piscina-y-buda"), alt: "Piscina rodeada de jardín, con la escultura de Buda entre las plantas" },
     buda: { src: img.ext("02-jardin-buda"), alt: "Escultura de Buda entre agapantos y enredaderas en el jardín" },
     parrillaJardin: { src: img.ext("03-cabana-parrilla-y-jardin"), alt: "Cabaña de piedra con la parrilla, la mesa y el parque", position: "55% 65%" },
     frente: { src: img.ext("04-frente-cabanas-y-parque"), alt: "Frente de las cabañas con el parque, flores y el camino de lajas", position: "50% 32%" },
@@ -327,7 +328,7 @@ export const park = {
     { icon: "waves", title: "Piscina de 8×5 m", text: "Con deck y reposeras" },
     { icon: "grill", title: "Parrilla propia", text: "Con mesa exterior en cada cabaña" },
   ] satisfies Feature[],
-  photoMain: photos.ext.piscina,
+  photoMain: photos.ext.piscinaBuda,
   photoSecondary: photos.ext.parrillaJardin,
   photoDetail: photos.ext.buda,
   // Ej: { src: "/videos/parque.mp4", poster: photos.ext.piscina.src, format: "vertical", title: "La pileta" }
@@ -371,6 +372,7 @@ export const gallerySection = {
 
 /** Fotos de la galería general, con su categoría para los filtros. */
 export const galleryPhotos: (Photo & { category: "cabana-1-dormitorio" | "cabana-2-dormitorios" | "exteriores" })[] = [
+  { ...photos.ext.piscinaBuda, category: "exteriores" },
   { ...photos.ext.piscina, position: undefined, zoom: undefined, category: "exteriores" },
   ...Object.values(photos.c1).map((p) => ({ ...p, category: "cabana-1-dormitorio" as const })),
   { ...photos.ext.frente, position: undefined, category: "exteriores" },
