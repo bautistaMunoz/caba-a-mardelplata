@@ -21,8 +21,8 @@ import type { Cabin, Feature, Photo, Video } from "./types";
 // Marca y contacto
 // ---------------------------------------------------------------------------
 
-/** TODO: reemplazar por el dominio final cuando esté. Se usa en sitemap, OG y canonical. */
-export const siteUrl = "https://cabanas-tierrafiel.vercel.app";
+/** Dominio final. Se usa en sitemap, OG y canonical. */
+export const siteUrl = "https://tierrafiel.com";
 
 export const brand = {
   name: "Cabañas Tierrafiel",
