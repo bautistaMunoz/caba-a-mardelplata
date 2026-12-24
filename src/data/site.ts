@@ -22,7 +22,7 @@ import type { Cabin, Feature, Photo, Video } from "./types";
 // ---------------------------------------------------------------------------
 
 /** Dominio final. Se usa en sitemap, OG y canonical. */
-export const siteUrl = "https://tierrafiel.com";
+export const siteUrl = "https://www.tierrafiel.com";
 
 export const brand = {
   name: "Cabañas Tierrafiel",
